@@ -1,0 +1,7 @@
+{
+    "model": "Random Forest",
+    "threshold": 0.45,
+    "validation_cost_inr": 52500,
+    "false_negatives": 20,
+    "false_positives": 95
+}

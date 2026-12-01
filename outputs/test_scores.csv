@@ -1,0 +1,2 @@
+model,threshold,accuracy,precision,recall,f1_score,roc_auc,true_negatives,false_positives,false_negatives,true_positives,business_cost_inr
+Random Forest,0.45,0.7645833333333333,0.4715909090909091,0.8058252427184466,0.5949820788530465,0.8592619299013675,284,93,20,83,51900
