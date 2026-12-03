@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .env
 .ipynb_checkpoints/
+/data/tataplay.db
+/data/chroma_db/
+*.tmp
+*.temp
+*.bak
+*.swp
